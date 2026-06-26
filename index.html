@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Clone</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="top-box">
+        <div class="logo">
+          <i class="fa-brands fa-spotify"></i>
+          <span>Spotify</span>
+        </div>
+
+        <div class="menu active">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </div>
+
+        <div class="menu">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span>Search</span>
+        </div>
+      </div>
+
+      <div class="library-box">
+        <div class="library-title">
+          <i class="fa-solid fa-book"></i>
+          <h3>Your Library</h3>
+        </div>
+
+        <div class="song-list">
+
+          <div class="song-item">
+            <i class="fa-solid fa-music"></i>
+            <div class="song-info">
+              <h4>On-Top-Karan-Aujla.mp3</h4>
+              <p>Harry</p>
+            </div>
+            <button>Play Now</button>
+            <i class="fa-regular fa-circle-play"></i>
+          </div>
+
+          <div class="song-item">
+            <i class="fa-solid fa-music"></i>
+            <div class="song-info">
+              <h4>Oouuu-Karan-Aujla.mp3</h4>
+              <p>Harry</p>
+            </div>
+            <button>Play Now</button>
+            <i class="fa-regular fa-circle-play"></i>
+          </div>
+
+          <div class="song-item">
+            <i class="fa-solid fa-music"></i>
+            <div class="song-info">
+              <h4>Softly-Karan-Aujla.mp3</h4>
+              <p>Harry</p>
+            </div>
+            <button>Play Now</button>
+            <i class="fa-regular fa-circle-play"></i>
+          </div>
+
+          <div class="song-item">
+            <i class="fa-solid fa-music"></i>
+            <div class="song-info">
+              <h4>They-Know-Karan-Aujla.mp3</h4>
+              <p>Harry</p>
+            </div>
+            <button>Play Now</button>
+            <i class="fa-regular fa-circle-play"></i>
+          </div>
+
+          <div class="song-item">
+            <i class="fa-solid fa-music"></i>
+            <div class="song-info">
+              <h4>Try-Me-Karan-Aujla.mp3</h4>
+              <p>Harry</p>
+            </div>
+            <button>Play Now</button>
+            <i class="fa-regular fa-circle-play"></i>
+          </div>
+
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+      <nav class="navbar">
+        <div class="nav-icons">
+          <i class="fa-solid fa-chevron-left"></i>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+
+        <div class="auth-buttons">
+          <button class="signup">Sign up</button>
+          <button class="login">Log in</button>
+        </div>
+      </nav>
+
+      <section class="playlist-section">
+        <h1>Spotify Playlists</h1>
+
+        <div class="playlist-grid">
+
+          <div class="playlist-card">
+            <p class="tag">Calm your Anger</p>
+            <img src="images/images.jpg" alt="Playlist">
+            <h2>Diljit Dosanjh</h2>
+            <p>Diljit Dosanjh hits</p>
+          </div>
+
+          <div class="playlist-card">
+            <p class="tag">Bright Songs for you</p>
+            <img src="images/As.jpg" alt="Playlist">
+            <h2>Go Funky</h2>
+            <p>Love is in the air</p>
+          </div>
+
+          <div class="playlist-card active-card">
+            <p class="tag">Yes, Just Chill</p>
+            <img src="images/karan.jpg" alt="Playlist">
+            <h2>Karan Aujla</h2>
+            <p>Karan Aujla for you</p>
+          </div>
+
+          <div class="playlist-card">
+            <p class="tag">Old Songs for you</p>
+            <img src="images/UDN.jpg" alt="Playlist">
+            <h2>Udit Narayan hits</h2>
+            <p>Old Love Vibes</p>
+          </div>
+
+          <div class="playlist-card">
+            <p class="tag">Haryanvi Songs for you</p>
+            <img src="images/MS.jpg" alt="Playlist">
+            <h2>Masoom Sharma hits</h2>
+            <p>Songs for you</p>
+          </div>
+
+          <div class="playlist-card small-card">
+            <img src="images/aslam.jpg" alt="Playlist">
+            <h2>Atif Aslam hits</h2>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- MUSIC PLAYER -->
+  <footer class="player">
+    <div class="current-song">
+      <p>Phir Kabhi- Atif Aslam</p>
+    </div>
+
+    <div class="player-controls">
+      <div class="buttons">
+        <i class="fa-solid fa-backward-step"></i>
+        <i class="fa-regular fa-circle-play play-main"></i>
+        <i class="fa-solid fa-forward-step"></i>
+      </div>
+
+      <div class="progress">
+        <span>00:00</span>
+        <input type="range" value="0">
+        <span>00:00</span>
+      </div>
+    </div>
+  </footer>
+   <footer class="copyright">
+    <p>© 2026 Spotify Clone | Developed by Chirag Saini</p>
+   </footer>
+
+</body>
+</html>
